@@ -1,0 +1,35 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.pub-cache/
+**/.pub/
+**/build/
+
+# Android related
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+**/android/app/src/debug
+**/android/app/src/profile
+**/android/local.properties
+**/android/key.properties
+**/android/flutter_export_environment.sh
+**/android/gradlew
+**/android/gradlew.bat
+**/android/.gradle
+
+# Visual Studio Code
+.vscode/
